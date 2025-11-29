@@ -1,0 +1,26 @@
+{
+  "Spenzer Plaza": {
+    "Small Pizza": 100.0,
+    "Large Pizza": 160.0,
+    "Veg. Burger": 120.0,
+    "Chicken Burger": 210.0,
+    "CocoCola": 60.0,
+    "Pepsi": 60.0
+  },
+  "Snack Stall": {
+    "Pav Bhaji": 70.0,
+    "Vada Bhav": 90.0,
+    "Pani Puri": 70.0,
+    "Sola Puri": 60.0
+  },
+  "Saravana Hotel": {
+    "Idli": 50.0,
+    "Masala Dosai": 80.0,
+    "Ghee Roast": 90.0,
+    "Chappati": 50.0,
+    "Paratto": 60.0
+  },
+  "Aruvi Sweet Stall": {
+    "Laddu": 50.0
+  }
+}
